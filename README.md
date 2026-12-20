@@ -167,12 +167,12 @@ python tests/windows_fullscreen_smoke.py --run --observe-pid 1234
 本仓库分两部分，授权范围不同，请勿混为一谈：
 
 - **SwordSifu 原创部分**（`personal_hid.py`、`personal_devices.py`、测试、
-  以及对面板/托盘/图标的改写）采用 [MIT](LICENSE)。
+  以及对面板/托盘/图标的改写）采用 [MITNC-1.0](LICENSE)。
 - **来自上游的部分**（`app.py`、`battery.py`、`bt_battery.py`、`darkrim_proto.py`、
   `hid_win.py`、`win_link.py`、`win_shell.py`、`PROMPT.md` 等）来自
   [yszyszysz233/2.4G-battery-viewer](https://github.com/yszyszysz233/2.4G-battery-viewer)，
   上游**没有附带开源许可证**，README 注明“仅供学习与个人使用”。
-  因此这部分不随本仓库的 MIT 授权，整体再分发或商用请另行取得上游授权。
+  因此这部分不随本仓库的 MITNC-1.0 授权，整体再分发或商用请另行取得上游授权。
 
 详细划分见 [NOTICE](NOTICE)。
 
